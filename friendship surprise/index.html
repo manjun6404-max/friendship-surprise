@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Friendship</title>
+</head>
+
+<body style="text-align:center; font-family:Arial; background:#fce4ec;">
+
+<h1>Welcome 💙</h1>
+
+<h3>Enter Your Name</h3>
+<input type="text" id="name" placeholder="palli">
+<br><br>
+
+<button onclick="goYes()">YES 😊</button>
+<button onclick="goNo()">NO 😐</button>
+
+<script>
+function goYes() {
+  let name = document.getElementById("name").value;
+  localStorage.setItem("friendName", name);
+  window.location.href = "yes.html";
+}
+
+function goNo() {
+  let name = document.getElementById("name").value;
+  localStorage.setItem("friendName", name);
+  window.location.href = "no.html";
+}
+</script>
+
+</body>
+</html>

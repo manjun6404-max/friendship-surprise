@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome Back</title>
+
+<style>
+body {
+  text-align:center;
+  font-family:Arial;
+  background:linear-gradient(to right,#ff9a9e,#fad0c4);
+  overflow:hidden;
+}
+
+.confetti {
+  position:fixed;
+  width:10px;
+  height:10px;
+  animation:fall 3s infinite;
+}
+
+@keyframes fall {
+  0% {top:-10px;}
+  100% {top:100vh;}
+}
+
+img {
+  width:200px;
+  margin:10px;
+  border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+let name = localStorage.getItem("friendName");
+document.write("<h1>Welcome back, " + name + " 🤝❤️</h1>");
+
+for(let i=0;i<70;i++){
+  let c=document.createElement("div");
+  c.className="confetti";
+  c.style.left=Math.random()*100+"vw";
+  c.style.backgroundColor=["red","blue","yellow","green","purple"][Math.floor(Math.random()*5)];
+  c.style.animationDuration=(Math.random()*3+2)+"s";
+  document.body.appendChild(c);
+}
+</script>
+
+<p>“A true friend stays forever.”</p>
+<p>“Friendship is a blessing.”</p>
+
+<h3>Our Memories 📸</h3>
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+
+</body>
+</html>
